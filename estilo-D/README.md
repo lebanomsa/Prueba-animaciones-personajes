@@ -1,61 +1,69 @@
 # Aswang navideño, estilo D (Luces de árbol)
 
-En cada vista previa, la fila de arriba es el **original** y la de abajo el **estilo D**. La columna izquierda muestra la animación con murciélagos y la derecha sin murciélagos.
+En cada vista previa, la fila de arriba es el **original** y la de abajo el **estilo D**. Cuando la animación tiene murciélagos, la columna izquierda los muestra y la derecha no.
 
-## Ajustes generales (aplicados a todas las animaciones)
+## Paleta final (opción 2, "Terciopelo de árbol")
 
-- **Vestido burdeos más claro**, para que se distinga a tamaño real.
-- **Arma** en tono carbón cálido con **filos dorados**, en lugar del gris plano. Así combina con la estrella y los murciélagos sin confundirse con el verde del pelo.
+| Parte | Color |
+|---|---|
+| Pelo | Verde pino |
+| Corona | Estrella dorada de árbol, con destello |
+| Estrellas del pelo y bombillas | Luces de colores que se encienden y apagan |
+| Sujetador | Burdeos |
+| **Falda** | **Verde pino oscuro con borde dorado** |
+| **Mangas** | **Burdeos** |
+| Garras de las manos | Gris metálico original |
+| Arma | Carbón cálido con filos dorados |
+| Medias | Verde bosque |
+| Murciélagos | Dorados |
+
+Las otras opciones que se compararon están en [`opciones-falda-mangas/`](opciones-falda-mangas/README.md).
 
 ---
 
-## 00. Idle (actualizado con los ajustes)
+## 00. Idle
 
 ![Idle](00_idle/idle_preview.gif)
 
 Hoja: [`idle_sheet.png`](00_idle/idle_sheet.png) · [x4](00_idle/idle_sheet_x4.png) · [fondo magenta](00_idle/idle_sheet_magenta.png)
-Frames de 64 × 64 px. Fila 1 con murciélagos, fila 2 sin murciélagos.
+Frames de 64 × 68 px, 8 frames. Fila 1 con murciélagos, fila 2 sin murciélagos.
 
 ---
 
-## 01. Descended (ronda 1)
+## 01. Descended
 
 ![Descended](01_descended/descended_preview.gif)
 
-- **Frame 1 (agachada, cabeza inclinada):** la estrella está **girada 25°** para seguir la inclinación de la cabeza, igual que lo hacía la corona original.
-- **Frame 2 (levantándose):** la estrella vuelve a estar derecha y lanza un destello.
-- Las luces del pelo **cambian de color entre los dos frames**, y hay bombillas pequeñas extra en las coletas.
-- Los murciélagos son dorados, igual que en el idle.
+- En el frame 1 la estrella está girada 25° para seguir la cabeza inclinada.
+- En la pose agachada, los brazos y el pecho se separaron a mano.
 
 Hoja: [`descended_sheet.png`](01_descended/descended_sheet.png) · [x4](01_descended/descended_sheet_x4.png) · [fondo magenta](01_descended/descended_sheet_magenta.png)
-Frames de 58 × 59 px (el original mide 54 × 47; se añadió espacio arriba para la estrella). Fila 1 con murciélagos, fila 2 sin murciélagos.
-En la vista previa, el frame 1 dura 300 ms y el frame 2 dura 400 ms para que se aprecie. Son valores de vista previa, no los tiempos del juego.
+Frames de 58 × 59 px, 2 frames. Fila 1 con murciélagos, fila 2 sin murciélagos.
 
 ---
 
-## 02. Commanding (ronda 2)
+## 02. Commanding
 
 ![Commanding](02_commanding/commanding_preview.gif)
 
-- Los 6 frames van desde la mano en la cabeza hasta el gesto de señalar. El brazo que señala mantiene el **guantelete gris metálico** del original, igual que en el idle.
-- El frame del barrido (las estelas de movimiento) conserva sus colores originales para que el gesto se lea igual.
-- La estrella está derecha en todos los frames porque la cabeza no se inclina. Lanza un destello cada pocos frames.
+- El brazo que señala lleva la manga burdeos y la garra metálica gris.
+- La estela de movimiento conserva sus colores originales.
 
 Hoja: [`commanding_sheet.png`](02_commanding/commanding_sheet.png) · [x4](02_commanding/commanding_sheet_x4.png) · [fondo magenta](02_commanding/commanding_sheet_magenta.png)
-Frames de 57 × 55 px (el original mide 53 × 43). Esta animación no tiene versión con murciélagos.
-En la vista previa, el último frame se mantiene 500 ms.
+Frames de 57 × 55 px, 6 frames, sin versión con murciélagos.
 
 ---
 
-## 03. Victory (ronda 2)
+## 03. Victory
 
 ![Victory](03_victory/victory_preview.gif)
 
-- Bebe la poción y alza el frasco vacío. La **poción sigue roja**, que combina con el verde y el burdeos.
-- El brazo que sostiene el frasco mantiene el guantelete gris en los 14 frames.
-- Las **bombillas de las coletas siguen el movimiento del pelo** de un frame a otro, en lugar de saltar de sitio.
-- Las luces se van encendiendo y apagando a lo largo de la animación.
+- Las bombillas de las coletas siguen el movimiento del pelo.
+- La poción sigue roja y el frasco vacío conserva su cristal blanco.
 
 Hoja: [`victory_sheet.png`](03_victory/victory_sheet.png) · [x4](03_victory/victory_sheet_x4.png) · [fondo magenta](03_victory/victory_sheet_magenta.png)
-Frames de 52 × 56 px (el original mide 48 × 44). Esta animación no tiene versión con murciélagos.
-En la vista previa, el último frame se mantiene 600 ms.
+Frames de 52 × 56 px, 14 frames, sin versión con murciélagos.
+
+---
+
+Los tiempos de los GIF son solo para la vista previa, no son los del juego.
