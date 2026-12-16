@@ -66,4 +66,31 @@ Frames de 52 × 56 px, 14 frames, sin versión con murciélagos.
 
 ---
 
+## 04. Flying (ronda 3)
+
+![Flying](04_flying/flying_preview.gif)
+
+- En esta animación los murciélagos la llevan volando, por eso solo existe la versión con murciélagos. Todos pasan a dorado.
+- La estrella está **girada 45°** porque en el vuelo la cabeza va muy inclinada hacia delante.
+- Los brazos abiertos llevan manga burdeos y garras grises. El pecho, la falda y las medias siguen la paleta final.
+
+Hoja: [`flying_sheet.png`](04_flying/flying_sheet.png) · [x4](04_flying/flying_sheet_x4.png) · [fondo magenta](04_flying/flying_sheet_magenta.png)
+Frames de 56 × 61 px, 8 frames, una sola fila.
+
+---
+
+## 05. Long Range Attack (ronda 3)
+
+![Long Range Attack](05_long_range/long_range_preview.gif)
+
+- **Fila 1, Preparación (2 frames):** en el primer frame está agachada y la estrella va girada 40°. En el segundo ya adopta la pose de disparo.
+- **Fila 2, Bucle (8 frames):** el brazo derecho estirado lleva manga burdeos y garra gris. El arma apunta hacia atrás con su tono carbón y filos dorados.
+- Los dos grupos comparten el mismo tamaño de frame y la misma posición, así que la preparación enlaza con el bucle sin saltos.
+- La vista previa reproduce la preparación una vez y luego el bucle dos veces.
+
+Hoja: [`long_range_sheet.png`](05_long_range/long_range_sheet.png) · [x4](05_long_range/long_range_sheet_x4.png) · [fondo magenta](05_long_range/long_range_sheet_magenta.png)
+Frames de 55 × 55 px. Fila 1 preparación, fila 2 bucle.
+
+---
+
 Los tiempos de los GIF son solo para la vista previa, no son los del juego.
